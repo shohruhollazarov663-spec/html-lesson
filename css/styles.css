@@ -1,0 +1,11 @@
+/* CSS selector- CSS da elementni tanlash */
+/* element (tag) selector */
+h1{
+    text-align: center;
+    color: blue;
+ }
+ p{
+    background-color:aqua;
+    color: brown;
+    text-align: center;
+ }
